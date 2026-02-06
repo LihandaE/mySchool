@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %} Teachers List{% endblock title %}
+
+{% block content %}
+<h2>Welcome to the school of schools</h2>
+
+{% for school in schools %}
+<h2>My First name is {{Teacher.first_name}}</h2>
+<p>Last name is:  {{Teacher.last_name}}</p>
+<p>Email: {{Teacher.email}}</p>
+<img src="{{Teacher.image.url}}" alt="Teacher's photo">
+
+{% endfor %}
+
+{% endblock content %}

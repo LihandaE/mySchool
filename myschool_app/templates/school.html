@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %} school home{% endblock title %}
+
+{% block content %}
+<h2>Welcome to the school of schools</h2>
+
+{% for school in schools %}
+<h2>My is {{school.school_name}}</h2>
+<p>Address:  {{school.address}}</p>
+<p>Located in: {{school.location}}</p>
+<p>Taught by: {{school.teachers}}</p>
+{% endfor %}
+
+{% endblock content %}
